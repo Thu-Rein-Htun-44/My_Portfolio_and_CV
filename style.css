@@ -1,0 +1,206 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+* {
+    font-size: 1.5em;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    color: #E5E7EB;
+}
+
+body {
+    background-color: #0F172A;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navBar {
+    background-color: #1E293B;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 1vw;
+    height: 7vh;
+}
+
+.navBar a {
+    margin: 1vw;
+    padding: 0.5vw;
+
+}
+
+.navBar a:hover {
+    background-color: #10b981;
+    text-decoration: underline;
+    margin: 0;
+    font-size: 1.7em;
+    padding: 1vw;
+}
+
+.body {
+    height: 86vh;
+}
+
+.content {
+    font-size: 1.5rem;
+    display: flex;
+    /* background: blue; */
+    height: 86vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.myPhoto {
+    height: 50vh;
+    margin: 10vw;
+    border-radius: 30vw;
+    background: #000;
+}
+
+.foot {
+    /* background-color: #0000ff; */
+    background-color: #0F172A;
+    display: flex;
+    height: 4vh;
+    padding: 1vh;
+    justify-content: space-between;
+    align-items: end;
+    font-size: 0.9em;
+    /* background-color: #10b981; */
+}
+
+.icon a {
+    margin-left: 2vw;
+}
+
+.type {
+    /* background: blue; */
+    height: 40vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 1vw;
+    /* align-items: center; */
+}
+
+.type .button {
+    margin-top: 3vw;
+    background-color: #6366F1;
+    padding: 0.6vw;
+    width: fit-content;
+    border-radius: 50px;
+}
+
+.button:hover {
+    background-color: #10b981;
+}
+
+.bi:hover {
+    background-color: #ffffff;
+}
+
+.bi-facebook:hover {
+    color: #0000ff;
+}
+
+.bi-envelope-at-fill:hover {
+    color: #ff0000;
+}
+
+.bi-telephone-fill:hover {
+    color: green;
+}
+
+.name {
+    color: #10b981;
+    font-size: 1em;
+}
+
+.link {
+    color: #6366F1;
+    font-size: 1em;
+}
+
+.texts {
+    text-align: justify;
+    height: 77vh;
+    overflow: auto;
+    /* background: skyblue; */
+    padding: 2vw;
+
+}
+
+.thank {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.project {
+    padding: 3vw;
+}
+
+.project p {
+    padding: 1vw;
+    font-size: 1em;
+}
+
+.project a {
+    font-size: 1em;
+    margin-left: 1vw;
+    color: #6366F1;
+}
+
+.projectHead {
+    color: #10b981;
+    margin: 3vw;
+}
+
+.project a:hover {
+    color: #10b981;
+    font-size: 1.2em;
+    text-decoration: underline;
+
+}
+
+.contact {
+    height: 86vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact_div {
+    gap: 0.5vw;
+    min-width: fit-content;
+    min-height: fit-content;
+    display: flex;
+    margin: 1vw;
+    padding: 1vw;
+    background-color: #ffffff;
+    width: 50vw;
+}
+
+.contact_div .bi-facebook {
+    color: #0000ff
+}
+
+.contact_div .bi-envelope-at-fill {
+    color: #ff0000;
+}
+
+.contact_div .bi-telephone-fill {
+    color: #10b981
+}
+
+.contact_div a {
+    color: #6366F1;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.contact_div p {
+    color: #10b981;
+}
